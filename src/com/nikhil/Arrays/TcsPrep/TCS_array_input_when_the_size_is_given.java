@@ -1,4 +1,4 @@
-package com.nikhil.Arrays;
+package com.nikhil.Arrays.TcsPrep;
 import java.util.*;
 
 public class TCS_array_input_when_the_size_is_given {

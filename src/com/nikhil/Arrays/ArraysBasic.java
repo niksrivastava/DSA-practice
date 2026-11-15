@@ -2,7 +2,7 @@ package com.nikhil.Arrays;
 
 import java.util.*;
 
-public class BasicArray {
+public class ArraysBasic {
     public static void main(String[] args) {
         int[] ros;
         ros = new int[5];

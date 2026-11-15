@@ -1,4 +1,4 @@
-package com.nikhil.Arrays;
+package com.nikhil.Arrays.TcsPrep;
 
 import java.io.*;
 import java.util.Scanner;
