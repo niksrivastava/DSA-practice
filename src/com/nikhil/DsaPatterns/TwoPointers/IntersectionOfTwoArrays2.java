@@ -1,8 +1,8 @@
-package com.nikhil.Arrays.Questions;
+package com.nikhil.DsaPatterns.TwoPointers;
 
 import java.util.Arrays;
 
-public class IntersectionOfTwoArrays {
+public class IntersectionOfTwoArrays2 {
     public static void main(String[] args) {
         int [] num1 = {1,2,2,1};
         int [] num2 = {2,2};
